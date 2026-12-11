@@ -6,7 +6,7 @@
  * 1. Copy this file to generate-<name>-post.ts
  * 2. Create a <name>-manifest.json with your entries
  * 3. Fill in the plugin fields below
- * 4. Create .github/workflows/<name>.yml (copy cosmo-daily.yml as template)
+ * 4. Run it by hand: npx tsx scripts/generate-<name>-post.ts (no schedule runs it)
  * 5. Update the about page with the new series description
  *
  * The series-runner handles everything else: manifest tracking, previous

@@ -60,3 +60,14 @@ Check out [our documentation](https://docs.astro.build) or jump into our [Discor
 ## Credit
 
 This theme is based off of the lovely [Bear Blog](https://github.com/HermanMartinus/bearblog/).
+
+## Testing
+
+No hosted CI runs for this repository. Run these from a clean clone before you push.
+
+```sh
+npm ci
+npx astro build
+```
+
+A push no longer publishes the site, and the article scripts (`scripts/generate-*-post.ts`) run only by hand.
